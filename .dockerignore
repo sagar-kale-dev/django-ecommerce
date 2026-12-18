@@ -1,0 +1,45 @@
+# Version control & local IDE/OS files
+
+.git/
+.gitignore
+.vscode/
+.idea/
+_.swp
+_.swo
+.DS_Store
+Thumbs.db
+
+# Python & virtual environments
+
+**pycache**/
+_.py[cod]
+_$py.class
+\*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment files & secrets (injected via Compose env_file / environment)
+
+#.env
+#.env.\*
+#!.env.example
+
+# Media, static & local database files
+
+media/
+staticfiles/
+_.sqlite3
+_.sqlite3-journal
+\*.log
+
+# Docker folder (optional unless scripts inside docker/ are needed at build time)
+
+docker/

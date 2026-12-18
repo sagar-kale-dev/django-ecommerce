@@ -329,6 +329,8 @@ python manage.py dbshell
 
 If the PostgreSQL shell opens successfully, Django is connected to your PostgreSQL database.
 
+![alt text](ecommerce.png)
+
 ---
 
 ### Step 14: Configure Django REST Framework Settings

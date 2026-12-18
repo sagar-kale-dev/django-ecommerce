@@ -1,0 +1,12 @@
+services:
+  ecommerce-app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: ecommerce-app:uat
+    ports:
+      - "8000:8000"
+    environment:
+      ENVIRONMENT: uat
+      DJANGO_SETTINGS_MODULE: config.settings.uat
+    command: ["python", "manage.py", "runserver", "0.0.0.0:8000"]

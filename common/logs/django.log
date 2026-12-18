@@ -1,0 +1,87 @@
+2026-12-17 07:37:33,468 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-17 07:38:16,461 [INFO] app.views: User login request initiated
+2026-12-17 07:38:17,067 [INFO] app.views: User exists
+2026-12-17 07:38:17,067 [INFO] app.views: User is active
+2026-12-17 07:38:17,074 [INFO] app.views: User refresh token generated
+2026-12-17 07:38:17,123 [INFO] django.server: "POST /api/login/ HTTP/1.1" 200 649
+2026-12-17 07:40:48,160 [INFO] django.utils.autoreload: /home/sagacity-sagar/Practice/Django/django-app-1/config/settings/common.py changed, reloading.
+2026-12-17 07:40:48,932 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-17 09:15:49,000 [INFO] django.server: "GET /admin/ HTTP/1.1" 302 0
+2026-12-17 09:15:49,122 [INFO] django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 34129
+2026-12-17 09:15:49,150 [INFO] django.server: "GET /static/admin/css/base.css HTTP/1.1" 304 0
+2026-12-17 09:15:49,154 [INFO] django.server: "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+2026-12-17 09:15:49,156 [INFO] django.server: "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+2026-12-17 09:15:49,158 [INFO] django.server: "GET /static/admin/css/login.css HTTP/1.1" 304 0
+2026-12-17 09:15:49,161 [INFO] django.server: "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+2026-12-17 09:15:49,164 [INFO] django.server: "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+2026-12-17 09:15:49,227 [INFO] django.server: "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+2026-12-17 09:15:49,311 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-17 09:15:49,311 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 32742
+2026-12-17 09:15:49,463 [INFO] django.server: "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+2026-12-17 09:15:49,469 [INFO] django.server: "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+2026-12-17 09:15:51,754 [INFO] django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+2026-12-17 09:15:51,879 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 45053
+2026-12-17 09:15:51,949 [INFO] django.server: "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+2026-12-17 09:15:51,959 [INFO] django.server: "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+2026-12-17 09:15:51,963 [INFO] django.server: "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+2026-12-17 09:16:00,538 [INFO] django.server: "GET /admin/token_blacklist/outstandingtoken/ HTTP/1.1" 200 50594
+2026-12-17 09:16:00,569 [INFO] django.server: "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,572 [INFO] django.server: "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,578 [INFO] django.server: "GET /static/admin/js/core.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,578 [INFO] django.server: "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,580 [INFO] django.server: "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,582 [INFO] django.server: "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+2026-12-17 09:16:00,582 [INFO] django.server: "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,603 [INFO] django.server: "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+2026-12-17 09:16:00,605 [INFO] django.server: "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,630 [INFO] django.server: "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,633 [INFO] django.server: "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,646 [INFO] django.server: "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+2026-12-17 09:16:00,653 [INFO] django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+2026-12-17 09:16:00,657 [INFO] django.server: "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,678 [INFO] django.server: "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 304 0
+2026-12-17 09:16:00,870 [INFO] django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+2026-12-17 09:16:00,870 [INFO] django.server: "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+2026-12-17 09:16:00,871 [INFO] django.server: "GET /static/admin/js/urlify.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,873 [INFO] django.server: "GET /static/admin/js/core.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,873 [INFO] django.server: "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+2026-12-17 09:16:00,874 [INFO] django.server: "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+2026-12-17 09:16:05,276 [INFO] django.server: "GET /admin/token_blacklist/blacklistedtoken/ HTTP/1.1" 200 44038
+2026-12-17 09:16:05,324 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:16:05,385 [INFO] django.server: "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+2026-12-17 09:16:05,558 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:16:09,483 [INFO] django.server: "GET /admin/token_blacklist/outstandingtoken/ HTTP/1.1" 200 50593
+2026-12-17 09:16:12,655 [INFO] django.server: "GET /admin/token_blacklist/blacklistedtoken/ HTTP/1.1" 200 44038
+2026-12-17 09:16:12,691 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:16:12,974 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:53:53,388 [INFO] django.server: "GET /api/schema/swagger-ui/ HTTP/1.1" 200 34505
+2026-12-17 09:53:53,676 [INFO] django.server: "GET /api/schema/ HTTP/1.1" 200 59737
+2026-12-17 09:54:01,578 [INFO] app.views: User login request initiated
+2026-12-17 09:54:01,950 [INFO] app.views: User exists
+2026-12-17 09:54:01,950 [INFO] app.views: User is active
+2026-12-17 09:54:01,967 [INFO] app.views: User refresh token generated
+2026-12-17 09:54:01,976 [INFO] django.server: "POST /api/login/ HTTP/1.1" 200 649
+2026-12-17 09:54:41,455 [INFO] django.server: "POST /api/refresh/ HTTP/1.1" 201 640
+2026-12-17 09:54:59,305 [INFO] app.views: User login request initiated
+2026-12-17 09:54:59,632 [INFO] app.views: User exists
+2026-12-17 09:54:59,632 [INFO] app.views: User is active
+2026-12-17 09:54:59,636 [INFO] app.views: User refresh token generated
+2026-12-17 09:54:59,645 [INFO] django.server: "POST /api/login/ HTTP/1.1" 200 649
+2026-12-17 09:55:21,053 [INFO] django.server: "POST /api/logout/ HTTP/1.1" 200 72
+2026-12-17 09:55:29,346 [INFO] django.server: "GET /admin/token_blacklist/outstandingtoken/ HTTP/1.1" 200 51556
+2026-12-17 09:55:29,625 [INFO] django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+2026-12-17 09:55:29,960 [INFO] django.server: "GET /admin/token_blacklist/blacklistedtoken/ HTTP/1.1" 200 47215
+2026-12-17 09:55:29,990 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:55:30,138 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:55:42,974 [INFO] django.server: "GET /admin/token_blacklist/outstandingtoken/ HTTP/1.1" 200 51556
+2026-12-17 09:55:45,453 [INFO] django.server: "GET /admin/token_blacklist/blacklistedtoken/ HTTP/1.1" 200 47215
+2026-12-17 09:55:45,499 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-17 09:55:45,764 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-12-18 01:38:21,022 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-18 01:38:29,070 [INFO] django.server: "GET /api/schema/swagger-ui/ HTTP/1.1" 200 34506
+2026-12-18 01:38:29,427 [INFO] django.server: "GET /api/schema/ HTTP/1.1" 200 59737
+2026-12-18 01:38:33,485 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 45055
+2026-12-18 01:38:33,781 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-18 01:38:33,782 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 32743
+2026-12-18 01:41:02,985 [INFO] django.server: "GET /api/schema/swagger-ui/ HTTP/1.1" 200 34505
+2026-12-18 01:41:03,348 [INFO] django.server: "GET /api/schema/ HTTP/1.1" 200 59737

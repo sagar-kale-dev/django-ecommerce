@@ -114,8 +114,8 @@ This document records the steps used to create this Django project.
 ### Step 1: Create Project Directory
 
 ```bash
-mkdir hospital_management_app
-cd hospital_management_app
+mkdir ecommerce_app
+cd ecommerce_app
 ```
 
 ---
@@ -287,7 +287,7 @@ Open **`core/settings.py`** and replace the default SQLite configuration:
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql",
-        "NAME": "hospital-management",
+        "NAME": "ecommerce-app",
         "USER": "myuser",
         "PASSWORD": "myuser",
         "HOST": "localhost",
